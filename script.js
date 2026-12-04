@@ -181,10 +181,10 @@ document.getElementById("gift-box")?.addEventListener("keydown", (event) => {
     07. MUSIC PLAYER
 ========================================================= */
 const songs = [
-    { title: "Song One", artist: "My birthday playlist", file: "music/birthday-song.mp3", icon: "🎵" },
+    { title: "Song One", artist: "My birthday playlist", file: "birthday-song.mp3", icon: "🎵" },
     
-    { title: "Song Two", artist: "Sweet melodies",       file: "music/song2.mp3", icon: "🌷" },
-    { title: "Song Three", artist: "Happy little vibes",   file: "music/song3.mp3", icon: "🌸" },
+    { title: "Song Two", artist: "Sweet melodies",       file: "song2.mp3", icon: "🌷" },
+    { title: "Song Three", artist: "Happy little vibes",   file: "song3.mp3", icon: "🌸" },
 ];
 
 let currentSongIndex = 0;
