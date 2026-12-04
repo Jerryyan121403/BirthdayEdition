@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffe2ec">
+    <title>Birthday Surprise ♡</title>
+    <link rel="shortcut icon" href="images/favicon.jpg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Nunito:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- =====================================
+     01. INTRO SCREEN
+====================================== -->
+<div id="intro-screen">
+    <div id="flower-matrix"></div>
+    <div class="intro-card">
+        <h1>♡ A Birthday Surprise ♡</h1>
+        <p>
+            Someone prepared something special for you...
+            <br>
+            Are you ready to open it? 🌸
+        </p>
+
+        <button class="intro-btn" onclick="openSurprise()">
+            OPEN SURPRISE ✨
+        </button>
+    
+    </div>
+</div>
+
+<!-- =====================================
+     02. MAIN CONTENT
+====================================== -->
+<div id="main-content">
+
+    <!-- THREE FLOATING PHOTO BALLOONS -->
+    <div id="balloon-layer">
+
+        <!-- BALLOON 1 -->
+        <div class="photo-balloon balloon-pink">
+            <div class="balloon-body"></div>
+            <div class="balloon-string"></div>
+            <div class="balloon-photo">
+                <img
+                    src="images/balloon-photo1.jpg"
+                    alt="Birthday memory 1">
+            </div>
+        </div>
+
+        <!-- BALLOON 2 -->
+        <div class="photo-balloon balloon-purple">
+            <div class="balloon-body"></div>
+            <div class="balloon-string"></div>
+            <div class="balloon-photo">
+                <img
+                    src="images/balloon-photo2.jpg"
+                    alt="Birthday memory 2">
+            </div>
+        </div>
+
+        <!-- BALLOON 3 -->
+        <div class="photo-balloon balloon-yellow">
+            <div class="balloon-body"></div>
+            <div class="balloon-string"></div>
+            <div class="balloon-photo">
+                <img
+                    src="images/balloon-photo3.jpg"
+                    alt="Birthday memory 3">
+            </div>
+        </div>
+    </div>
+
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            Pew Pew. <span>♡</span>
+        </div>
+        <div class="header-tag">
+            Birthday Edition 🎀
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-sticker sticker-one">🌸</div>
+        <div class="hero-sticker sticker-two">🎂</div>
+        <div class="hero-label">
+            SPECIAL DAY • DECEMBER 24.
+        </div>
+        <h1>
+            Happy Birthday
+            <br>
+            <span>Maria Jesusa ♡</span>
+        </h1>
+        <p>
+            Another year, another chapter,
+            another reason to smile! ✨
+        </p>
+    </section>
+
+
+    <!-- COUNTDOWN SECTION -->
+    <section class="countdown-section">
+        <div class="countdown-card">
+            <h2>🎀 Birthday Countdown 🎀</h2>
+            <div class="countdown">
+                <div class="time-box">
+                    <strong id="days">00</strong>
+                    <span>Days</span>
+                </div>
+                <div class="time-box">
+                    <strong id="hours">00</strong>
+                    <span>Hours</span>
+                </div>
+                <div class="time-box">
+                    <strong id="minutes">00</strong>
+                    <span>Minutes</span>
+                </div>
+                <div class="time-box">
+                    <strong id="seconds">00</strong>
+                    <span>Seconds</span>
+                </div>
+            </div>
+            <p id="countdown-message">
+                Counting down to your special day! 💗
+            </p>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section class="gallery-section">
+        <div class="section-heading">
+            <small>MEMORIES • MOMENTS • SMILES</small>
+            <h2>Little Photo Gallery 📸</h2>
+            <p>
+                Every picture holds a little message ♡
+                <br>
+                Tap or hover over a picture to reveal it!
+            </p>
+        </div>
+
+
+        <div class="gallery-grid">
+
+            <!-- PHOTO 01 -->
+            <div
+                class="comic-card"
+                tabindex="0"
+                role="button"
+                aria-pressed="false"
+                aria-label="Photo 1. Reveal birthday message">
+                <div class="comic-card-inner">
+                    <div class="comic-front">
+                        <img src="images/photo1.jpg" alt="Memory 1">
+                        <div class="photo-caption">
+                            <span class="photo-number">PHOTO 01</span>
+                            <h3>A Lovely Memory ♡</h3>
+                            <p>A moment worth remembering.</p>
+                        </div>
+                    </div>
+
+
+                    <div class="comic-back">
+                        <div class="back-icon">🌸</div>
+                        <h3>Dear Maria ♡</h3>
+                        <p>
+                            Some memories are too special to forget.
+                            This picture is one of those little moments
+                            that deserves to be remembered forever.
+                        </p>
+                        <div class="back-footer">
+                            MADE WITH LOVE ♡
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PHOTO 02 -->
+            <div
+                class="comic-card"
+                tabindex="0"
+                role="button"
+                aria-pressed="false"
+                aria-label="Photo 2. Reveal birthday message">
+                <div class="comic-card-inner">
+                    <div class="comic-front">
+                        <img src="images/photo2.jpg" alt="Memory 2">
+                        <div class="photo-caption">
+                            <span class="photo-number">PHOTO 02</span>
+                            <h3>Little Moments ✨</h3>
+                            <p>Small things, big memories.</p>
+                        </div>
+                    </div>
+
+
+                    <div class="comic-back">
+                        <div class="back-icon">💗</div>
+                        <h3>Keep Smiling!</h3>
+                        <p>
+                            Never forget that your smile can make
+                            an ordinary day feel a little more special.
+                            Keep spreading happiness wherever you go.
+                        </p>
+                        <div class="back-footer">
+                            YOU ARE SPECIAL ♡
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- PHOTO 03 -->
+            <div
+                class="comic-card"
+                tabindex="0"
+                role="button"
+                aria-pressed="false"
+                aria-label="Photo 3. Reveal birthday message">
+                <div class="comic-card-inner">
+                    <div class="comic-front">
+                        <img src="images/photo3.jpg" alt="Memory 3">
+                        <div class="photo-caption">
+                            <span class="photo-number">PHOTO 03</span>
+                            <h3>Smile Collection 🌷</h3>
+                            <p>Keep the happy moments close.</p>
+                        </div>
+                    </div>
+
+
+                    <div class="comic-back">
+                        <div class="back-icon">🌷</div>
+                        <h3>Beautiful Memories</h3>
+                        <p>
+                            Life is made of little moments.
+                            May you always find reasons to laugh,
+                            enjoy life, and create beautiful memories.
+                        </p>
+                        <div class="back-footer">
+                            A MOMENT TO TREASURE ♡
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PHOTO 04 -->
+            <div
+                class="comic-card"
+                tabindex="0"
+                role="button"
+                aria-pressed="false"
+                aria-label="Photo 4. Reveal birthday message">
+                <div class="comic-card-inner">
+                    <div class="comic-front">
+                        <img src="images/photo4.jpg" alt="Memory 4">
+                        <div class="photo-caption">
+                            <span class="photo-number">PHOTO 04</span>
+                            <h3>Another Chapter 💗</h3>
+                            <p>Every picture tells a story.</p>
+                        </div>
+                    </div>
+
+
+                    <div class="comic-back">
+                        <div class="back-icon">🎀</div>
+                        <h3>New Beginnings</h3>
+                        <p>
+                            Another year means another opportunity
+                            to discover new things, learn, grow,
+                            and make your dreams come closer.
+                        </p>
+                        <div class="back-footer">
+                            YOUR STORY CONTINUES ♡
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- PHOTO 05 -->
+            <div
+                class="comic-card"
+                tabindex="0"
+                role="button"
+                aria-pressed="false"
+                aria-label="Photo 5. Reveal birthday message">
+                <div class="comic-card-inner">
+                    <div class="comic-front">
+                        <img src="images/photo5.jpg" alt="Memory 5">
+                        <div class="photo-caption">
+                            <span class="photo-number">PHOTO 05</span>
+                            <h3>Golden Memories 🌼</h3>
+                            <p>Moments that brighten every day.</p>
+                        </div>
+                    </div>
+
+
+                    <div class="comic-back">
+                        <div class="back-icon">🌼</div>
+                        <h3>Stay Wonderful!</h3>
+                        <p>
+                            I hope you never lose your curiosity,
+                            kindness, and the little things that
+                            make every day an adventure.
+                        </p>
+                        <div class="back-footer">
+                            KEEP SHINING ♡
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- PHOTO 06 -->
+            <div
+                class="comic-card"
+                tabindex="0"
+                role="button"
+                aria-pressed="false"
+                aria-label="Photo 6. Reveal birthday message">
+                <div class="comic-card-inner">
+                    <div class="comic-front">
+                        <img src="images/photo6.jpg" alt="Memory 6">
+                        <div class="photo-caption">
+                            <span class="photo-number">PHOTO 06</span>
+                            <h3>Forever in the Album ♡</h3>
+                            <p>A memory saved, a smile replayed.</p>
+                        </div>
+                    </div>
+
+
+                    <div class="comic-back">
+                        <div class="back-icon">🎂</div>
+                        <h3>Happy Birthday!</h3>
+                        <p>
+                            May this year bring you happiness,
+                            wonderful opportunities, unforgettable
+                            adventures, and countless reasons to smile.
+                        </p>
+                        <div class="back-footer">
+                            HAPPY BIRTHDAY, MARIA! ♡
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MUSIC SECTION -->
+    <section class="music-section">
+        <div class="music-wrapper">
+            <div class="section-heading">
+                <small>SONGS • VIBES • MELODIES</small>
+                <h2>Music Corner 🎧</h2>
+                <p>
+                    A little playlist for your special day ♡
+                </p>
+            </div>
+
+            <div class="music-card">
+
+                <!-- MUSIC DISPLAY -->
+                <div class="music-top">
+
+                    <div class="album-art" id="album-art">
+                        🎵
+                    </div>
+                    <div class="music-info">
+                        <small>NOW PLAYING</small>
+                        <h3 id="song-title">Select a song</h3>
+                        <p id="song-artist">
+                            Birthday playlist ♡
+                        </p>
+                        <div class="music-status" id="music-status">
+                            READY TO PLAY
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PLAYLIST -->
+                <div class="playlist">
+                    <button
+                        class="song-item active"
+                        onclick="selectSong(0)">
+                        <div class="song-icon">🎵</div>
+                        <div class="song-details">
+                            <strong>Song One</strong>
+                            <small>My birthday playlist</small>
+                        </div>
+                        <span class="song-play-indicator">▶</span>
+                    </button>
+
+                    <button
+                        class="song-item"
+                        onclick="selectSong(1)">
+                        <div class="song-icon">🌷</div>
+                        <div class="song-details">
+                            <strong>Song Two</strong>
+                            <small>Sweet melodies</small>
+                        </div>
+                        <span class="song-play-indicator">♫</span>
+                    </button>
+
+                    <button
+                        class="song-item"
+                        onclick="selectSong(2)">
+                        <div class="song-icon">🌸</div>
+                        <div class="song-details">
+                            <strong>Song Three</strong>
+                            <small>Happy little vibes</small>
+                        </div>
+                        <span class="song-play-indicator">♫</span>
+                    </button>
+                </div>
+
+                <!-- PROGRESS -->
+                <div class="progress-area">
+                    <input
+                        type="range"
+                        id="progress"
+                        min="0"
+                        max="100"
+                        value="0"
+                        aria-label="Song progress">
+                    <div class="time-display">
+                        <span id="current-time">0:00</span>
+                        <span id="duration">0:00</span>
+                    </div>
+                </div>
+
+                <!-- PLAYER CONTROLS -->
+                <div class="player-controls">
+                    <button
+                        class="player-btn"
+                        onclick="previousSong()"
+                        title="Previous song"
+                        aria-label="Previous song">
+                        ⏮
+                    </button>
+
+                    <button
+                        class="player-btn main-play"
+                        id="play-btn"
+                        onclick="togglePlay()"
+                        title="Play or pause"
+                        aria-label="Play or pause">
+                        ▶
+                    </button>
+
+                    <button
+                        class="player-btn"
+                        onclick="nextSong()"
+                        title="Next song"
+                        aria-label="Next song">
+                        ⏭
+                    </button>
+                </div>
+
+                <!-- VOLUME -->
+                <div class="volume-area">
+                    <span>
+                        <i class="fa-solid fa-volume-low"></i>
+                    </span>
+                    <input
+                        type="range"
+                        id="volume"
+                        min="0"
+                        max="1"
+                        step="0.01"
+                        value="0.7"
+                        aria-label="Volume">
+                    <span>
+                        <i class="fa-solid fa-volume"></i>
+                    </span>
+                </div>
+
+                <p class="music-note">
+                    ♡ Press play and enjoy the music ♡
+                </p>
+                <audio id="audio-player" preload="metadata"></audio>
+            </div>
+        </div>
+    </section>
+
+    <!-- BIRTHDAY LETTER -->
+    <section class="letter-section">
+        <div class="letter-container">
+            <div class="section-heading">
+                <small>A LITTLE NOTE</small>
+                <h2>Letters & Wishes 💌</h2>
+            </div>
+
+            <button
+                class="letter-btn"
+                id="letter-button"
+                onclick="toggleLetter()">
+                OPEN THE LETTER ♡
+            </button>
+
+            <div class="letter" id="birthday-letter">
+                <h2>Happy Birthday! 🎂</h2>
+
+                <p>
+                    Happy birthday! I hope your day is filled with happiness,
+                    laughter, wonderful memories, and little things that make
+                    you smile.
+                </p>
+
+                <p>
+                    May this new chapter bring you opportunities to learn,
+                    grow, discover new things, and enjoy every moment of life.
+                    Remember to appreciate yourself, your achievements,
+                    and the progress you make along the way.
+                </p>
+
+                <p>
+                    Keep being kind, stay curious, and never stop chasing
+                    the things that inspire you. Wishing you a year filled
+                    with peace, fun, memorable adventures, and success
+                    in everything you do.
+                </p>
+
+                <p style="text-align: center; margin-top: 20px;">
+                    Have an amazing birthday! 🌸
+                    <br>
+                    <strong>Enjoy your special day! ♡</strong>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GIFT SURPRISE -->
+    <section class="gift-section">
+        <div class="section-heading">
+            <small>ONE LAST THING</small>
+            <h2>A Tiny Gift For You 🎁</h2>
+            <p>
+                Click the gift box to reveal your surprise!
+            </p>
+        </div>
+
+        <div
+            class="gift-box"
+            id="gift-box"
+            onclick="openGift()"
+            role="button"
+            tabindex="0"
+            aria-label="Open birthday gift">
+            🎁
+        </div>
+
+        <div class="gift-message" id="gift-message">
+            <h2>✨ Surprise! ✨</h2>
+            <p>
+                Your gift is a reminder to keep smiling, keep learning,
+                and enjoy all the wonderful little moments life brings.
+            </p>
+            <p style="margin-top: 10px;">
+                Happy Birthday! 🌸💗
+            </p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2026 Birthday Surprise
+        <!-- <span>FB: Jerryyan</span> -->
+    </footer>
+
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
